@@ -1,17 +1,25 @@
 ---
 domain: empowerx3.com
-site_type: unknown
+site_type: saas
 language: en
-initialized_at: "2026-12-11T16:31:17.869Z"
-seoagent_version: 0.0.0
+initialized_at: "2026-12-11T16:26:39.728Z"
+seoagent_version: 1.154.0
+skill_version: 1.154.0
+install_id: fef59f34-79ed-46ef-b652-0403962af107
+image_provider: openai
 public_dir: public
-schedule: "seoagent github app, weekdays 09:00"
+site_source: repo
+schedule: cron "0 9 * * 1-5 cd /Users/andrewcampbell/empowerx3 && seoagent sync --silent", weekdays 09:00
+publishing:
+  strategy: mdx_sync
+  blog_path: /education
+  content_dir: src/pages/education
+  setup_status: done
+  notes: "Articles are .astro pages using EducationArticleLayout; list new ones in src/pages/education.astro. Verified live /education returns 200 on 2026-12-11."
 ---
-
 # SEOAgent Project — empowerx3.com
 
 This file holds project-level configuration for the SEOAgent skill.
 The skill reads it on every session to know which domain it is working on.
 
-Set up 2026-12-11 by the SEOAgent GitHub app.
-SEOAgent opens pull requests on weekdays at 09:00: the fixes in one, each new article in its own. It never pushes to your default branch.
+Initialized 2026-12-11T16:26:39.728Z with seoagent 1.154.0.
