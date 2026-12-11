@@ -25,4 +25,5 @@
 
 ## Articles
 
+- [How Empowerx3s Medical Weight Loss Coaching Starts With Your Biology](https://empowerx3.com/education/how-empowerx3s-medical-weight-loss-coaching-starts-with-your-biology)
 - [The Complete EmpowerX3 Guide to Whole-Person Longevity](https://empowerx3.com/education/the-complete-empowerx3-guide-to-whole-person-longevity): Integrated longevity coaching, explained: how EmpowerX3 maps your DNA and blood work, then layers peptide therapy, medical weight loss, the ExoPod and body-mind-spirit coaching on top of your results.

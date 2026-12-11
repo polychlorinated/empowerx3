@@ -1,7 +1,7 @@
 ---
 generated: false
-discovered_at: 2026-12-11T17:56:21.397Z
-row_count: 25
+discovered_at: 2026-12-11T18:13:24.773Z
+row_count: 26
 ---
 
 # Pages discovered in the codebase
@@ -40,3 +40,4 @@ filled by `seoagent refresh --crawl` (a live fetch of each page).
 | https://empowerx3.com/terms | yes | — | 200 | yes | 1027 | astro, live-sitemap |
 | https://empowerx3.com/thank-you | no | — | 200 | yes | 53 | astro |
 | https://empowerx3.com/tools | yes | — | 200 | yes | 1370 | astro, live-sitemap |
+| https://empowerx3.com/education/how-empowerx3s-medical-weight-loss-coaching-starts-with-your-biology | no | — | — | — | — | astro |

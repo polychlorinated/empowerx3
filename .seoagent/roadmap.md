@@ -14,9 +14,9 @@ Generated 2026-12-11 from the Phase 1 audit (evidence: .seoagent/audit/evidence.
 - [ ] Request indexing in GSC for the 5 "URL is unknown to Google" pages (/book-exopod, /gut-rebuild, /education/wake-up-tired-after-8-hours, /education/why-detox-made-me-feel-worse, /education/the-complete-empowerx3-guide-to-whole-person-longevity)
 - [ ] Add 1–2 in-context internal links from /solutions and /tools to the 6 "Discovered - currently not indexed" education pages, then request indexing
 - [x] Resolve /contact canonical alternate (check chosen canonical in GSC; differentiate /contact vs /book or consolidate) — done 2026-12-11: form merged into /book (calendar + form + ContactPage schema), /contact 301s to /book, nav/footer/tools/education/terms/privacy links updated, /contact removed from sitemap
-- [ ] Fill `.seoagent/okf/` bundle (references/open-knowledge-format.md), `seoagent okf validate`, sync to publish at /.well-known/okf/
-- [ ] Write the next brief: how-empowerx3s-medical-weight-loss-coaching-starts-with-your-biology.md (SUB) — after the PILLAR deploys
-- [ ] Confirm GitHub app connection (`seoagent github status`) once the user completes Install & Authorize
+- [x] Fill `.seoagent/okf/` bundle (references/open-knowledge-format.md), `seoagent okf validate`, sync to publish at /.well-known/okf/ — done 2026-12-11: 13 files, validated, live at /.well-known/okf/index.md (200)
+- [x] Write the next brief: how-empowerx3s-medical-weight-loss-coaching-starts-with-your-biology.md (SUB) — done 2026-12-11: published live, tracked, pillar links to it
+- [x] Confirm GitHub app connection (`seoagent github status`) — connected: polychlorinated/empowerx3, setup PR #1 merged; weekday PRs active
 
 ## Low
 
