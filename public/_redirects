@@ -1,3 +1,4 @@
 /sitemap.xml /sitemap-index.xml 301
 /empower-core /solutions 301
 /empower-core/* /solutions 301
+/contact /book 301
