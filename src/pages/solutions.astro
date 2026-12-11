@@ -221,15 +221,19 @@ const addOns = [
           </h3>
           <ul class="m-0 p-0 list-none flex flex-col gap-3.5 text-lg leading-[1.4]" role="list">
             {[
-              "Low energy or fatigue that sleep doesn't fix",
-              'Brain fog or trouble focusing',
-              "Weight that's hard to explain or manage",
-              "Feeling \u201Coff\u201D despite normal lab results",
-              'Trying supplements and diets without knowing what your body actually needs',
+              { text: "Low energy or fatigue that sleep doesn't fix", href: '/education/mystery-fatigue' },
+              { text: 'Brain fog or trouble focusing', href: '/education/brain-fog-after-water-damage' },
+              { text: "Weight that's hard to explain or manage" },
+              { text: "Feeling \u201Coff\u201D despite normal lab results" },
+              { text: 'Trying supplements and diets without knowing what your body actually needs', href: '/education/why-probiotics-didnt-work' },
             ].map((item) => (
               <li class="flex gap-3 items-start">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#077a62" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="flex-none mt-0.5"><path d="M4 12l5 5L20 6"></path></svg>
-                <span>{item}</span>
+                {item.href ? (
+                  <a href={item.href} class="underline decoration-core-teal/40 underline-offset-4 hover:decoration-core-teal hover:opacity-85 transition-opacity">{item.text}</a>
+                ) : (
+                  <span>{item.text}</span>
+                )}
               </li>
             ))}
           </ul>
