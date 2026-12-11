@@ -1,140 +1,29 @@
-# EmpowerX3 — Longevity Wellness Center
+# EmpowerX3
 
 > EmpowerX3 is a longevity wellness center in Marble Falls, TX. Gary Brandt, a longevity coach, leads the Core Program: a one-time Core Analysis combining DNA Blueprint genetic testing and comprehensive blood work, a full analysis, a sit-down consultation, and a meal plan built from the results — available nationwide, with in-person services in Marble Falls. Optional add-ons build on the analysis: peptide therapy under medical supervision, the ExoPod 10-in-1 cellular recovery system, HRT & TRT, medical weight loss, sexual health therapy, clinical detox, 1-on-1 coaching, and genetic meal prep. EmpowerX3 also offers the 90-Day Gut Rebuild & Detox (digestion, energy and detox with labs and coaching), a Guided Mold Recovery program (exposure plan, labs including a mycotoxin panel, and a paced four-phase detox), and a Genetic Meal Prep service — chef-prepared whole-food meals (by Chef David) built from each client's genetic and bloodwork data. Approach: Body. Mind. Spirit. — optimizing all three simultaneously because "nothing works until everything works together."
 
-## About EmpowerX3
+## Pages
 
-- **Founder:** Gary Brandt — Longevity Coach, Medical Weight Loss Coach, Pain & Recovery Center Owner
-- **Location:** 303 Main Street #4, Marble Falls, TX 78654 (above Adriano's and Jardin Corona)
-- **Phone:** +1-512-799-9765
-- **Email:** gary@empowerx3.com
-- **Hours:** Mon–Thu 9am–6pm, Fri 9am–5pm, Sat 9am–2pm, closed Sunday
-- **Service area:** Marble Falls, Lakeway, Austin, Westlake Hills, Bee Cave, Cedar Park, TX
-- **Website:** https://empowerx3.com
+- [Longevity Coach Marble Falls TX | EmpowerX3 Core Program](https://empowerx3.com/): EmpowerX3 is Marble Falls' longevity coaching center. The Core Program maps your DNA and blood work, then builds a meal plan from your results. Gary Brandt, Longevity Coach.
+- [Book a 20-Minute Discovery Call — EmpowerX3](https://empowerx3.com/book): Book your free 20-minute discovery call with Gary. Map out your cellular health route and learn what an EmpowerX3 program looks like for your specific goals.
+- [Book an ExoPod Session — EmpowerX3](https://empowerx3.com/book-exopod): Book your ExoPod 10-in-1 cellular recovery session at the EmpowerX3 Longevity Center in Marble Falls, TX. Ten therapies in one 30-minute session.
+- [Book a Discovery Call — EmpowerX3](https://empowerx3.com/contact): Schedule your free 20-minute discovery call with Gary. Map out your cellular health route and learn what an EmpowerX3 program looks like for your specific goals.
+- [What's Draining You? A Solutions Library for Fatigue, Fog & Gut Issues | EmpowerX3](https://empowerx3.com/education): Tired, foggy, bloated or crashing — and no one can tell you why? Take the 60-second symptom check, then read the guide that matches. Root-cause answers for energy, digestion and environmental health. Free call.
+- [Brain Fog After Water Damage: Why It Lingers (and What Helps)](https://empowerx3.com/education/brain-fog-after-water-damage): The leak is fixed and the drywall is replaced — but the brain fog, fatigue and headaches are still there. Here's why symptoms can linger after water damage, how to test, and the paced recovery that helps.
+- [Bloated, Crashing & Running on Caffeine? Your Gut Might Be the Bottleneck | EmpowerX3](https://empowerx3.com/education/digestion-energy): Bloating that builds through the day, a 2 p.m. crash, unrefreshing sleep, cravings that win. If two or more sound familiar, your gut may be the bottleneck. Here's the 90-day fix. Free discovery call.
+- [Always Tired & Foggy? When Your Home Might Be the Problem | EmpowerX3](https://empowerx3.com/education/mystery-fatigue): Tired, foggy and no one can explain why? If symptoms ease when you leave home and return when you come back, your environment may be part of the story. Here's how to check — and what helps. Free discovery call.
+- [Waking Up Tired After 8 Hours? What Your Sleep Isn't Telling You](https://empowerx3.com/education/wake-up-tired-after-8-hours): You sleep 8 hours and wake up unrefreshed. Here's the gut connection most sleep advice never mentions — why serotonin made in the gut matters for sleep, and how a lab-guided gut rebuild helps.
+- [Why Am I Bloated Every Afternoon?](https://empowerx3.com/education/why-am-i-bloated-every-afternoon): Wake up feeling fine, bloated by dinner? Bloating that builds through the day is a pattern with causes — meal pacing, low stomach acid, imbalanced gut bacteria. Here's what's driving it and where to start.
+- [Why Did My Detox Make Me Feel Worse?](https://empowerx3.com/education/why-detox-made-me-feel-worse): You started a detox to feel better — and felt worse. Headaches, fatigue, fog, irritability. Here's why detoxes backfire, how pacing actually works, and what a safe, lab-guided detox looks like.
+- [Why Do I Feel Better When I Leave My House?](https://empowerx3.com/education/why-do-i-feel-better-when-i-leave-my-house): Feel better at work or on vacation but worse the moment you get home? Symptoms that follow the building instead of the calendar are a strong clue about your environment. Learn how to confirm it and what to do first.
+- [You Took Probiotics and Nothing Changed. Here's Why.](https://empowerx3.com/education/why-probiotics-didnt-work): Bought the expensive probiotics, took them faithfully, felt the same. Here's why probiotics alone rarely work — the order your gut actually needs: restore digestion, repair the lining, then repopulate.
+- [Empower X3 Core Program](https://empowerx3.com/empower-core/Main.dc)
+- [Genetic Meal Prep & DNA-Based Nutrition | EmpowerX3](https://empowerx3.com/genetic-meal-prep): Your genetics and methylation cycle should shape what you eat. EmpowerX3 builds chef-prepared meal plans from your DNA and bloodwork data.
+- [90-Day Gut Rebuild & Detox Program | EmpowerX3 Marble Falls, TX](https://empowerx3.com/gut-rebuild): Tired, bloated and running on caffeine? EmpowerX3's 90-day gut rebuild combines lab work, personal coaching and every product you need. Book a free call.
+- [Guided Mold Recovery & Detox Program | EmpowerX3 Marble Falls, TX](https://empowerx3.com/mold-recovery): Dealt with mold at home or work and still don't feel like yourself? EmpowerX3's guided mold recovery program pairs labs, coaching and a phased detox plan. Book a free call.
+- [Core Program: Genetic Blueprint & Meal Plan | EmpowerX3](https://empowerx3.com/solutions): EmpowerX3's Core Program maps your DNA and blood work, then builds a meal plan from your results. One-time $1,200 Core Analysis. Available nationwide.
+- [ExoPod · Wolfpack · Nutrition — Accelerators | EmpowerX3 Marble Falls TX](https://empowerx3.com/tools): EmpowerX3's cellular recovery tools: the ExoPod 10-in-1 cellular recovery pod, Wolfpack Hill Country hiking group, and genetic-based nutrition & supplement protocols. Marble Falls, TX.
 
-## Key Pages
+## Articles
 
-- [Home](https://empowerx3.com/): Overview of EmpowerX3, Gary Brandt's story, and the Body/Mind/Spirit three-pillar philosophy
-- [Core Program](https://empowerx3.com/solutions): The Genetic Blueprint Program — a $1,200 one-time Core Analysis: genetic testing and blood work labs, a full analysis, a sit-down consultation, and a meal plan built from your results. Available nationwide, with in-person services at the Marble Falls clinic. Add-ons: peptide therapy, ExoPod + red light, HRT & TRT therapy, medical weight loss, sexual health therapy, clinical detox, 1-on-1 coaching, and genetic meal prep
-- [Gut Rebuild](https://empowerx3.com/gut-rebuild): The 90-Day Gut Rebuild & Detox — baseline labs and day-90 retesting, one-on-one coaching (check-ins on days 1, 30, 60 and 90), a personalized protocol with every supplement included. Three phases: Days 1–30 Remove & Defend; Days 31–60 Repair & Repopulate; Days 61–90 Release & Rebalance. For afternoon crashes, bloating that builds through the day, cravings, unrefreshing sleep and brain fog
-- [Mold Recovery](https://empowerx3.com/mold-recovery): Guided Mold Recovery — exposure checklist and certified-inspector guidance, labs (mycotoxin panel plus blood/genetic panels) through a nationwide medical network, and a paced four-phase detox over about four months: Weeks 1–2 open the exits; Weeks 3–10 bind and clear; Weeks 6–18 restore the gut; Week 18+ rebuild and maintain. For people whose fatigue and fog started with a leak, flood, move, or water-damaged building
-- [Accelerators](https://empowerx3.com/tools): The ExoPod 10-in-1 cellular recovery pod (10 therapies in one 30-minute session, $99/session), the Wolfpack Hill Country hiking group, and genetic-based nutrition & supplement protocols
-- [Genetic Meal Prep](https://empowerx3.com/genetic-meal-prep): Why your genetics and methylation cycle should shape what you eat — and how EmpowerX3 turns DNA and bloodwork data into chef-prepared meals by Chef David
-- [Education Hub](https://empowerx3.com/education): Symptom-first Solutions Library — a 60-second symptom check that routes to two pathways ("Tired, Foggy & No One Can Tell You Why" for environmental exposure; "Bloated, Crashing & Running on Caffeine" for gut issues), six symptom-led articles, and the cellular/mitochondrial science behind every program
-- [Contact](https://empowerx3.com/contact): Book a free 20-minute discovery call with Gary Brandt
-- [Privacy Policy](https://empowerx3.com/privacy)
-- [Terms of Service](https://empowerx3.com/terms)
-
-## Education Hub: Symptom-First Guides
-
-The Solutions Library organizes content by symptom pattern rather than diagnosis, because people search by how they feel.
-
-- [Tired, Foggy & No One Can Tell You Why](https://empowerx3.com/education/mystery-fatigue): Guide for symptoms that follow a building — better away from home, worse upon return, worse on damp days. Explains the exposure-first sequence (certified inspection, remediation), why DIY detoxes backfire, and the four phases of Mold Recovery
-- [Bloated, Crashing & Running on Caffeine](https://empowerx3.com/education/digestion-energy): Guide for the gut-energy pattern — afternoon crashes, progressive bloating, cravings, unrefreshing sleep. About 80% of the immune system sits along the gut and most serotonin is made there. Explains the three phases of the 90-Day Gut Rebuild
-
-**Symptom articles (environmental pathway):**
-
-- [Why Do I Feel Better When I Leave My House?](https://empowerx3.com/education/why-do-i-feel-better-when-i-leave-my-house): Symptoms that ease away from home and return with you signal the building. First step is stopping exposure, not supplements
-- [Brain Fog After Water Damage: Why It Lingers](https://empowerx3.com/education/brain-fog-after-water-damage): Why symptoms outlast cleanup, and the paced recovery order: confirm exposure stopped, test (mycotoxin panel), then phased support
-- [Why Did My Detox Make Me Feel Worse?](https://empowerx3.com/education/why-detox-made-me-feel-worse): Feeling worse on a detox usually means toxins are mobilized faster than the body clears them — a pacing and ordering problem, not a personal failure
-
-**Symptom articles (gut pathway):**
-
-- [Why Am I Bloated Every Afternoon?](https://empowerx3.com/education/why-am-i-bloated-every-afternoon): Bloating that builds through the day is a pattern driven by slowed digestion, meal pacing and gut imbalance; the fix starts with labs
-- [Waking Up Tired After 8 Hours?](https://empowerx3.com/education/wake-up-tired-after-8-hours): Unrefreshing sleep connects to gut health — most serotonin is gut-made and feeds the melatonin pathway
-- [You Took Probiotics and Nothing Changed. Here's Why.](https://empowerx3.com/education/why-probiotics-didnt-work): Probiotics are step three; digestion restoration and lining repair come first. Order matters more than the bottle
-
-## Core Program (Genetic Blueprint & Meal Plan)
-
-The Core Program looks at two things together: your genetics (how your body was built to run — using certain vitamins, processing fats and carbs, handling inflammation and detox) and your current blood work (how your body is doing right now). Putting the two side by side shows where your body is struggling and why, so the program gets to the root cause instead of chasing symptoms.
-
-**The Core Analysis — $1,200 one-time:**
-
-- Genetic testing and blood work labs
-- Full analysis of your results
-- Sit-down consultation to go over your labs
-- A meal plan based on your results
-- Retesting over time to make sure your plan is working
-
-Your genetic test is done once and is yours for life. The program is available nationwide, with in-person services at the Marble Falls clinic.
-
-**In-house supplements:** based on your results, we can provide a supplement routine with our in-house supplements. Buy the genetic test and get 25% off all supplements and nutritional products for your first 90 days, then 20% off with a subscription. Discount applies to supplements and nutritional items only, not services or add-ons.
-
-**Add-ons (everything else is optional, built on the Core Analysis):**
-
-- Peptide therapy — under medical supervision, after an evaluation confirms eligibility
-- ExoPod + red light — red light is one of 10 therapies in the ExoPod, at the Marble Falls clinic
-- HRT & TRT therapy — provided by licensed providers
-- Medical weight loss — medically guided programs built around your results
-- Sexual health therapy — over-the-counter and prescription-grade options
-- Clinical detox — programs for parasites and for mold
-- 1-on-1 coaching — regular calls for habits, protocol adjustments and mindset
-- Genetic meal prep — Chef David's whole-food meals, built from your DNA data
-
-**Important:** EmpowerX3 is a lifestyle coaching and wellness optimization service, not a medical treatment. All peptides and prescription compounds are offered exclusively through licensed healthcare providers. Coaches do not diagnose, prescribe, or treat medical conditions.
-
-## ExoPod 10-in-1 Cellular Recovery
-
-The ExoPod delivers 10 advanced cellular therapies in a single 30-minute session for $99. Recommended 2–3 sessions per week.
-
-**Therapies in a session:**
-
-1. **BioAlign Balance Therapy** — rotating magnetic field for nervous system reset (fight-or-flight to rest-and-digest)
-2. **Oxygen Ion Air Therapy** — negative ion infusion for mental clarity and mood
-3. **DeepWave Energy Therapy** — terahertz frequency for cellular communication and ATP production
-4. **Photon Glow Light Therapy** — red (630–660nm) and near-infrared (850–940nm) light for mitochondrial health and collagen production
-5. **Chromotherapy** — customizable ambient light for emotional and hormonal balance
-6. **Resonance Pulse Therapy** — vibration wave for lymphatic drainage
-7. **O3 Cleanse** — medical-grade ozone disinfection between every session
-8. **Integrated Infrared Heat & Convection** — detoxifying thermal environment for weight loss and recovery
-
-See https://empowerx3.com/tools for the complete 10-therapy sequence.
-
-**Results timeline:** Immediate stress relief within 1–5 sessions; enhanced skin tone, reduced inflammation, and weight loss benefits within 2–4 weeks; comprehensive cellular renewal and sustainable weight management at 4–12+ weeks.
-
-## Wolfpack Hill Country Hiking Group
-
-Monthly guided group hikes through Texas Hill Country for men — testing rebuilt bodies against real terrain, with group accountability and post-hike biometric reviews.
-
-## Genetic-Based Nutrition & Supplements
-
-Every protocol starts with a comprehensive genetic panel revealing how the body processes nutrients, responds to stress, and builds muscle. Based on the results, we can provide a supplement routine with our in-house supplements — buy the genetic test and get 25% off your first 90 days, then 20% off with a subscription.
-
-## Genetic Meal Prep (Chef-Prepared Meals from DNA & Bloodwork)
-
-EmpowerX3's Genetic Meal Prep service builds a meal plan from each client's genetic testing and bloodwork data, then translates that plan into real, whole-food meals prepared by Chef David — not supplements, shakes, or generic macro charts.
-
-**The science behind it:**
-
-- **Methylation** is a biochemical process happening billions of times per second in the body. It drives detoxification, mood and stress regulation, DNA expression, inflammation control, and energy production. It depends on dietary folate (B9), B12, B6, and choline.
-- **MTHFR gene variants** (the most well-known methylation-related variants) reduce how efficiently the body converts synthetic folic acid into its active form. People with these variants often benefit from naturally occurring folate (leafy greens, legumes, certain fruits) and foods rich in already-active B vitamins.
-- Other genetic variants influence how the body handles fats, carbohydrates, caffeine, histamine, and sodium — none of which appears on a standard nutrition label.
-- **Genetics + bloodwork together:** genetics reveal long-term predispositions (e.g., lower B12 conversion); bloodwork reveals current status (e.g., actually low B12). A meal plan built from both supports long-term biology and current health.
-
-**Why genetics-based meal planning beats generic diets:** nutrient needs become individualized; food works with your biology instead of against it; root-cause patterns like fatigue, brain fog, mood swings, and sluggish detoxification become easier to address through diet.
-
-**Methylation-supportive foods:** dark leafy greens, legumes, eggs, wild-caught salmon, beets, asparagus, avocado, and liver — matched to each client's variants and lab results.
-
-**Contact for Genetic Meal Prep:** gary@empowerx3.com or https://empowerx3.com/contact
-
-## Frequently Asked Questions
-
-- **What should I wear during my ExoPod session?** Minimal clothing or swimwear; long hair should be worn up so therapies can penetrate the skin directly
-- **How often should I use the ExoPod?** 2–3 times per week for significant weight loss and long-term anti-aging results
-- **Is the ExoPod safe?** Yes — non-invasive, non-ionizing frequencies; the pod is sanitized between every client with medical-grade ozone
-- **How much does the Core Program cost?** $1,200 one-time for the Core Analysis: genetic and blood work labs, a full analysis, a sit-down consultation, and a meal plan based on your results. Add-ons are optional
-- **Do I need to live in Marble Falls?** No — the Genetic Blueprint Program is available nationwide; ExoPod sessions and other clinic services are in-person in Marble Falls
-- **What is methylation and why does it matter?** Methylation is a biochemical process running billions of times per second that drives detoxification, mood regulation, DNA expression, inflammation control, and energy production; it depends on dietary folate, B12, B6, and choline
-- **What is the MTHFR gene variant?** A common genetic variant that reduces the efficiency of converting synthetic folic acid into active folate; people with it often do better with natural folate from leafy greens, legumes, and foods rich in active B vitamins
-- **What is the Genetic Meal Prep service?** EmpowerX3 builds a meal plan from your genetic and bloodwork data, then Chef David prepares the actual whole-food meals — see https://empowerx3.com/genetic-meal-prep
-- **What is the Gut Rebuild?** A 90-day program focused on digestion, energy and detox: baseline labs, three phases (Remove & Defend, Repair & Repopulate, Release & Rebalance), coaching on days 1/30/60/90, and every supplement included — see https://empowerx3.com/gut-rebuild
-- **What is Mold Recovery?** A ~4-month guided program for people whose fatigue, fog or symptoms followed a leak, flood or water-damaged building: exposure checklist, mycotoxin panel and labs via a nationwide medical network, and a paced four-phase detox — see https://empowerx3.com/mold-recovery
-- **Do I need to live in Marble Falls?** No — the Gut Rebuild and Mold Recovery deliver locally to Lakeway, Bee Cave, Spicewood, Marble Falls and Horseshoe Bay, and ship everywhere else
-- **Does EmpowerX3 diagnose or treat medical conditions?** No. EmpowerX3 provides lifestyle coaching, not medical treatment. Lab work and medical decisions are handled by licensed providers, and clients work alongside their own doctors
-
-## Contact
-
-- **Discovery call:** Free 20-minute consultation with Gary Brandt — https://empowerx3.com/contact
-- **Phone:** +1-512-799-9765
-- **Email:** gary@empowerx3.com
-- **Address:** 303 Main Street #4, Marble Falls, TX 78654
+- [The Complete Empowerx3 Guide To Whole Person Longevity](https://empowerx3.com/education/the-complete-empowerx3-guide-to-whole-person-longevity)
