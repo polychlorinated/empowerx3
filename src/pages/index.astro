@@ -21,13 +21,23 @@ import exopodHero from '@/assets/exopod1.webp';
 
   <!-- ─── Hero (Video Background) ─────────────────────────────────────── -->
   <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
-    <!-- Video Background -->
+    <!-- Mobile: static poster image (no 22MB video download on small screens) -->
+    <img
+      src="/exopod1.webp"
+      alt="The ExoPod 10-in-1 cellular recovery pod at the EmpowerX3 Biohacking Wellness Center"
+      class="absolute inset-0 w-full h-full object-cover z-0 md:hidden"
+      width="800"
+      height="600"
+      fetchpriority="high"
+    />
+    <!-- Desktop: Video Background -->
     <video
       autoplay
       muted
       loop
       playsinline
-      class="absolute inset-0 w-full h-full object-cover z-0"
+      preload="metadata"
+      class="absolute inset-0 w-full h-full object-cover z-0 hidden md:block"
       aria-hidden="true"
       poster="/exopod1.webp"
       fetchpriority="high"

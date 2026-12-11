@@ -1,0 +1,176 @@
+---
+export const prerender = true;
+
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import FAQSchema from '@/components/schema/FAQSchema.astro';
+
+const faqs = [
+  {
+    q: 'Is there still an EmpowerX3 location in Lakeway?',
+    a: 'The Lakeway retail store has closed. All services still serve Lakeway, but sessions now happen at our appointment-only office in Marble Falls, where the ExoPod lives.',
+  },
+  {
+    q: 'Where is the Marble Falls office?',
+    a: 'The Biohacking Wellness Center is at 303 Main Street #4, Marble Falls, TX 78654, above Adriano\u2019s & Jardin Corona. It is appointment only.',
+  },
+  {
+    q: 'Can I book an ExoPod session from Lakeway?',
+    a: 'Yes. Book online and choose a time at the Marble Falls office. One 30-minute session covers all 10 therapies. It is about a 20-minute drive from Lakeway.',
+  },
+  {
+    q: 'Do any programs work remotely from Lakeway?',
+    a: 'The Genetic Blueprint Program is available nationwide, and most coaching runs remotely. We also deliver locally to Lakeway, Bee Cave, Spicewood, Marble Falls and Horseshoe Bay.',
+  },
+];
+---
+
+<BaseLayout
+  title="Biohacking Lakeway TX | ExoPod & Longevity Coaching — EmpowerX3"
+  description="EmpowerX3 serves Lakeway, TX with ExoPod cellular recovery, longevity coaching and DNA-based wellness. By appointment at our Marble Falls office."
+  og={{
+    title: "Biohacking Lakeway TX | ExoPod & Longevity Coaching — EmpowerX3",
+    description: "ExoPod cellular recovery, longevity coaching and DNA-based wellness for Lakeway, TX. By appointment at the EmpowerX3 Marble Falls office.",
+    image: "https://empowerx3.com/empower-logo-full.webp",
+    type: "website"
+  }}
+  canonical="https://empowerx3.com/biohacking-lakeway"
+  schemaPageType="service"
+  schemaBreadcrumbs={[
+    { name: 'Home', url: 'https://empowerx3.com/' },
+    { name: 'Biohacking Lakeway', url: 'https://empowerx3.com/biohacking-lakeway' }
+  ]}
+  schemaService={{
+    name: 'Biohacking & Longevity Coaching for Lakeway, TX',
+    description: 'ExoPod 10-in-1 cellular recovery sessions, longevity coaching, the Genetic Blueprint Program and DNA-based wellness for the Lakeway area, by appointment at the EmpowerX3 Marble Falls office.',
+    provider: { '@type': 'LocalBusiness', name: 'EmpowerX3', url: 'https://empowerx3.com' },
+    areaServed: ['Lakeway', 'Westlake', 'Bee Cave', 'Spicewood', 'Marble Falls', 'Austin'],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Lakeway Services',
+      itemListElement: [
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'ExoPod 10-in-1 cellular recovery session (30 minutes)' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Genetic Blueprint Program with DNA and blood work analysis' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Longevity coaching and 1-on-1 coaching' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Medical weight loss, peptide therapy and clinical add-ons (where eligible)' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: '90-Day Gut Rebuild and guided mold recovery' } },
+      ]
+    }
+  }}
+>
+
+  <FAQSchema slot="head" faqs={faqs.map(({ q, a }) => ({ question: q, answer: a }))} />
+
+  <!-- ─── Hero ─────────────────────────────────────────────────────── -->
+  <section class="relative bg-stone-100 overflow-hidden">
+    <div class="absolute -top-20 -right-20 w-72 h-72 bg-gold-500/15 rounded-full blur-3xl pointer-events-none" aria-hidden="true"></div>
+
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+      <p class="text-core-teal font-heading font-semibold text-sm uppercase tracking-widest mb-3">Lakeway · Westlake · Bee Cave · Austin</p>
+      <h1 class="font-heading font-bold text-4xl md:text-6xl mb-6 max-w-3xl leading-tight text-stone-900">
+        Biohacking Lakeway: The ExoPod &amp; Longevity Coaching
+      </h1>
+      <p class="text-stone-600 text-xl max-w-2xl leading-relaxed mb-10">
+        EmpowerX3 still serves Lakeway with the full stack — the ExoPod 10-in-1 cellular recovery
+        pod, the Genetic Blueprint Program, medical weight loss and longevity coaching. The retail
+        store has closed; sessions now run by appointment at our Marble Falls office.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="/book-exopod" class="inline-flex items-center justify-center px-8 py-4 rounded-lg bg-gold-500 text-stone-950 font-bold text-lg hover:bg-gold-400 transition-colors">
+          Book an ExoPod Session
+        </a>
+        <a href="/book" class="inline-flex items-center justify-center px-8 py-4 rounded-lg border border-stone-300 text-stone-900 font-semibold text-lg hover:border-core-teal hover:text-core-teal transition-colors">
+          Book a Discovery Call
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Location Update ───────────────────────────────────────────── -->
+  <section class="py-16 bg-white border-b border-stone-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-heading font-bold text-3xl text-stone-900 mb-6">One thing changed: where you park</h2>
+      <p class="text-stone-600 leading-relaxed mb-4">
+        For years, EmpowerX3 ran a retail wellness store at Lohmans Crossing in Lakeway. That
+        storefront has closed. Nothing about the services changed — Lakeway is still inside our
+        service area, from coaching to local meal delivery — but everything now runs out of one
+        appointment-only office:
+      </p>
+      <div class="bg-stone-100 rounded-2xl border border-stone-200 p-6 mb-6">
+        <p class="font-heading font-semibold text-stone-900 text-lg mb-1">Biohacking Wellness Center</p>
+        <p class="text-stone-600">303 Main Street #4 · Marble Falls, TX 78654</p>
+        <p class="text-stone-500 text-sm mt-2">Appointment only · Above Adriano's &amp; Jardin Corona</p>
+      </div>
+      <p class="text-stone-600 leading-relaxed">
+        That is where the ExoPod sits now. The drive from Lakeway takes about 20 minutes, and you
+        book the exact slot you want online before you come.
+      </p>
+    </div>
+  </section>
+
+  <!-- ─── What Lakeway Gets ─────────────────────────────────────────── -->
+  <section class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-heading font-bold text-3xl text-stone-900 mb-8 text-center">The full EmpowerX3 stack, serving Lakeway</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-stone-100 rounded-2xl p-8 border border-stone-200">
+          <h3 class="font-heading font-bold text-xl text-stone-900 mb-2">ExoPod 10-in-1 Cellular Recovery</h3>
+          <p class="text-stone-600 text-sm leading-relaxed mb-4">
+            Ten therapies in one 30-minute session: red and near-infrared light, magnetic field
+            therapy, oxygen ion air, terahertz energy, chromotherapy, lymphatic vibration and
+            infrared heat. Book a single session or run a program of them.
+          </p>
+          <a href="/book-exopod" class="text-core-teal font-semibold hover:text-stone-900 transition-colors">Book an ExoPod session &rarr;</a>
+        </div>
+        <div class="bg-stone-100 rounded-2xl p-8 border border-stone-200">
+          <h3 class="font-heading font-bold text-xl text-stone-900 mb-2">Genetic Blueprint Program</h3>
+          <p class="text-stone-600 text-sm leading-relaxed mb-4">
+            DNA and blood work mapped, then a meal plan built from your results. Available
+            nationwide, so most of it runs from your living room in Lakeway — with the
+            consultation in person or on video.
+          </p>
+          <a href="/solutions" class="text-core-teal font-semibold hover:text-stone-900 transition-colors">See the Core Program &rarr;</a>
+        </div>
+        <div class="bg-stone-100 rounded-2xl p-8 border border-stone-200">
+          <h3 class="font-heading font-bold text-xl text-stone-900 mb-2">Longevity Coaching &amp; Medical Wellness</h3>
+          <p class="text-stone-600 text-sm leading-relaxed mb-4">
+            Medical weight loss built around your results, peptide therapy where you are eligible,
+            HRT and TRT through licensed providers, and regular 1-on-1 coaching — all available to
+            Lakeway clients.
+          </p>
+          <a href="/solutions" class="text-core-teal font-semibold hover:text-stone-900 transition-colors">See add-ons &rarr;</a>
+        </div>
+        <div class="bg-stone-100 rounded-2xl p-8 border border-stone-200">
+          <h3 class="font-heading font-bold text-xl text-stone-900 mb-2">Local Delivery &amp; Meal Prep</h3>
+          <p class="text-stone-600 text-sm leading-relaxed mb-4">
+            Supplements and products deliver locally to Lakeway, Bee Cave, Spicewood, Marble
+            Falls and Horseshoe Bay. Chef David's genetic meal prep turns your DNA results into
+            whole-food meals.
+          </p>
+          <a href="/genetic-meal-prep" class="text-core-teal font-semibold hover:text-stone-900 transition-colors">See genetic meal prep &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CTA ───────────────────────────────────────────────────────── -->
+  <section class="py-20 bg-stone-100 border-t border-stone-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="font-heading font-bold text-3xl md:text-4xl text-stone-900 mb-4">
+        Twenty minutes from Lakeway to a different kind of reset
+      </h2>
+      <p class="text-stone-600 text-lg leading-relaxed mb-8">
+        Book the ExoPod slot you want, or start with a free 20-minute discovery call. Gary reads
+        every message personally.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/book-exopod" class="inline-flex items-center justify-center px-8 py-4 rounded-lg bg-gold-500 text-stone-950 font-bold text-lg hover:bg-gold-400 transition-colors">
+          Book an ExoPod Session
+        </a>
+        <a href="/book" class="inline-flex items-center justify-center px-8 py-4 rounded-lg border border-stone-300 text-stone-900 font-semibold text-lg hover:border-core-teal hover:text-core-teal transition-colors">
+          Book a Discovery Call
+        </a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
