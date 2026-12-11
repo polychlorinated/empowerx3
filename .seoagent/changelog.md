@@ -13,3 +13,4 @@
 - [2026-12-11] Core Web Vitals measured (local Lighthouse, mobile): LCP 2.6s, TBT 610ms, CLS 0.034, perf 80. citations blocked: no Claude login/ANTHROPIC_API_KEY.
 - [2026-12-11] Citations baseline (Claude web-grounded, 6 queries): 1/6 cited. Only citation is https://empowerx3.com/biohacking-lakeway/ which now 404s live — dead cited URL; check whether Lakeway page was removed and should be restored. Missed queries logged in .seoagent/citations/scorecard.md.
 - [2026-12-11] Rebuilt /biohacking-lakeway (200 live): services serve Lakeway, retail store closed, appointment-only Marble Falls office. Footer link added. Homepage mobile hero now uses the poster image instead of the 22MB autoplay video: LCP 2.6s→1.9s, TBT 610→190ms, perf 80→96.
+- [2026-12-11] Published biohacking wellness center selection guide (how-to-choose-a-biohacking-wellness-center-in-texas). Weekly citations cron added (Mon 09:15, 6 queries, claude-sonnet-4-6).

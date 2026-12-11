@@ -17,7 +17,6 @@
 - [Why Did My Detox Make Me Feel Worse?](https://empowerx3.com/education/why-detox-made-me-feel-worse): You started a detox to feel better — and felt worse. Headaches, fatigue, fog, irritability. Here's why detoxes backfire, how pacing actually works, and what a safe, lab-guided detox looks like.
 - [Why Do I Feel Better When I Leave My House?](https://empowerx3.com/education/why-do-i-feel-better-when-i-leave-my-house): Feel better at work or on vacation but worse the moment you get home? Symptoms that follow the building instead of the calendar are a strong clue about your environment. Learn how to confirm it and what to do first.
 - [You Took Probiotics and Nothing Changed. Here's Why.](https://empowerx3.com/education/why-probiotics-didnt-work): Bought the expensive probiotics, took them faithfully, felt the same. Here's why probiotics alone rarely work — the order your gut actually needs: restore digestion, repair the lining, then repopulate.
-- [Main.dc](https://empowerx3.com/empower-core/Main.dc)
 - [Expected%20results%20and%20timeline %20ExoPod%20(2)%20(002).pdf](https://empowerx3.com/Expected%20results%20and%20timeline_%20ExoPod%20(2)%20(002).pdf)
 - [Genetic Meal Prep & DNA-Based Nutrition | EmpowerX3](https://empowerx3.com/genetic-meal-prep): Your genetics and methylation cycle should shape what you eat. EmpowerX3 builds chef-prepared meal plans from your DNA and bloodwork data.
 - [90-Day Gut Rebuild & Detox Program | EmpowerX3 Marble Falls, TX](https://empowerx3.com/gut-rebuild): Tired, bloated and running on caffeine? EmpowerX3's 90-day gut rebuild combines lab work, personal coaching and every product you need. Book a free call.
@@ -28,4 +27,5 @@
 ## Articles
 
 - [How Empowerx3s Medical Weight Loss Coaching Starts With Your Biology](https://empowerx3.com/education/how-empowerx3s-medical-weight-loss-coaching-starts-with-your-biology)
+- [How To Choose A Biohacking Wellness Center In Texas](https://empowerx3.com/education/how-to-choose-a-biohacking-wellness-center-in-texas)
 - [The Complete EmpowerX3 Guide to Whole-Person Longevity](https://empowerx3.com/education/the-complete-empowerx3-guide-to-whole-person-longevity): Integrated longevity coaching, explained: how EmpowerX3 maps your DNA and blood work, then layers peptide therapy, medical weight loss, the ExoPod and body-mind-spirit coaching on top of your results.
