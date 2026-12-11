@@ -20,8 +20,9 @@ Generated 2026-12-11 from the Phase 1 audit (evidence: .seoagent/audit/evidence.
 
 ## Low
 
-- [ ] Measure Core Web Vitals (LCP/CLS/INP) via PageSpeed Insights
-- [ ] `seoagent citations` once a few articles are live (AEO/GEO tracking)
+- [x] Measure Core Web Vitals (LCP/CLS/INP) via PageSpeed Insights — measured 2026-12-11 with local Lighthouse (PSI quota exhausted): LCP 2.6s, TBT 610ms, CLS 0.034, score 80. See audit/latest.md § Core Web Vitals.
+- [ ] Fix homepage CWV: no hero-video autoplay on mobile (poster + preload none), trim unused JS, then re-measure
+- [ ] `seoagent citations` once Claude login/ANTHROPIC_API_KEY is available (blocked 2026-12-11: no Claude Code session)
 
 ## Cluster plan (cloud-managed — pulled via sync)
 

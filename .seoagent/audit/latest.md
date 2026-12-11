@@ -48,6 +48,20 @@ Authoritative URL Inspection verdicts for property `sc-domain:empowerx3.com`: **
 - The page serves a self-referencing canonical, but Google considers it a duplicate of another page it chose instead. /contact and /book are both booking pages; Google likely canonicalized one.
 - Fix: check the GSC URL Inspection report for /contact to see the chosen canonical, then make the two booking pages distinct (different purpose copy) or point one at the other deliberately.
 
+## Core Web Vitals (Lighthouse lab, mobile emulation — 2026-12-11, local machine)
+
+Lab values for https://empowerx3.com/ (PageSpeed API quota was exhausted; Lighthouse run locally against the live site):
+
+- **LCP: 2.6 s** — right at the "needs improvement" boundary (>2.5 s). Medium. Suspect: the full-screen hero video (autoplay `gary-hero.mp4` + poster `/exopod1.webp`) competes with the H1 for the LCP slot on mobile.
+- **TBT: 610 ms** — well above the <200 ms target; medium. INP on real devices will likely land "needs improvement". Unused JavaScript flagged.
+- **CLS: 0.034** — passes (<0.1).
+- FCP 1.8 s, Speed Index 2.5 s, TTI 7.9 s. Lighthouse perf score: 80.
+
+Fixes (homepage is a designed page — apply with owner sign-off):
+1. Don't autoplay the hero video on mobile: poster + `preload="none"` until interaction, so the LCP image paints without the mp4 competing for bandwidth.
+2. Trim/defer portal + platform scripts on the homepage; inline the critical CSS above the fold.
+3. Consider compressing `gary-hero.mp4` or swapping in a short loop; re-measure after each change.
+
 ## Remaining open items (not crawl findings)
 
 ### 6. [Medium] No OKF bundle served at /.well-known/okf/index.md

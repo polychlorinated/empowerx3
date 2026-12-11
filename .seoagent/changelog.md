@@ -10,3 +10,6 @@
 - [2026-12-11] OKF bundle filled and published (13 files: Organization index, 7 concepts, 3 FAQs, 1 article, log) → live at /.well-known/okf/index.md (200). Commit e51f9b2.
 - [2026-12-11] Sub-pillar published: how-empowerx3s-medical-weight-loss-coaching-starts-with-your-biology (~1,700 words, "medical weight loss program"). Links up to pillar twice; pillar links down. Tracked. Commit e51f9b2.
 - [2026-12-11] GitHub app connected (polychlorinated/empowerx3); setup PR #1 merged into main; .seoagent/ state committed to repo (bee7122). Indexing re-check: 15/20 (75%).
+- [2026-12-11] Core Web Vitals measured (local Lighthouse, mobile): LCP 2.6s, TBT 610ms, CLS 0.034, perf 80. citations blocked: no Claude login/ANTHROPIC_API_KEY.
+- [2026-12-11] Citations baseline (Claude web-grounded, 6 queries): 1/6 cited. Only citation is https://empowerx3.com/biohacking-lakeway/ which now 404s live — dead cited URL; check whether Lakeway page was removed and should be restored. Missed queries logged in .seoagent/citations/scorecard.md.
+- [2026-12-11] Rebuilt /biohacking-lakeway (200 live): services serve Lakeway, retail store closed, appointment-only Marble Falls office. Footer link added. Homepage mobile hero now uses the poster image instead of the 22MB autoplay video: LCP 2.6s→1.9s, TBT 610→190ms, perf 80→96.

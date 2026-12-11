@@ -5,6 +5,7 @@
 ## Pages
 
 - [Longevity Coach Marble Falls TX | EmpowerX3 Core Program](https://empowerx3.com/): EmpowerX3 is Marble Falls' longevity coaching center. The Core Program maps your DNA and blood work, then builds a meal plan from your results. Gary Brandt, Longevity Coach.
+- [Biohacking Lakeway](https://empowerx3.com/biohacking-lakeway)
 - [Book a 20-Minute Discovery Call — EmpowerX3](https://empowerx3.com/book): Book your free 20-minute discovery call with Gary. Map out your cellular health route and learn what an EmpowerX3 program looks like for your specific goals.
 - [Book an ExoPod Session — EmpowerX3](https://empowerx3.com/book-exopod): Book your ExoPod 10-in-1 cellular recovery session at the EmpowerX3 Longevity Center in Marble Falls, TX. Ten therapies in one 30-minute session.
 - [What's Draining You? A Solutions Library for Fatigue, Fog & Gut Issues | EmpowerX3](https://empowerx3.com/education): Tired, foggy, bloated or crashing — and no one can tell you why? Take the 60-second symptom check, then read the guide that matches. Root-cause answers for energy, digestion and environmental health. Free call.
@@ -17,6 +18,7 @@
 - [Why Do I Feel Better When I Leave My House?](https://empowerx3.com/education/why-do-i-feel-better-when-i-leave-my-house): Feel better at work or on vacation but worse the moment you get home? Symptoms that follow the building instead of the calendar are a strong clue about your environment. Learn how to confirm it and what to do first.
 - [You Took Probiotics and Nothing Changed. Here's Why.](https://empowerx3.com/education/why-probiotics-didnt-work): Bought the expensive probiotics, took them faithfully, felt the same. Here's why probiotics alone rarely work — the order your gut actually needs: restore digestion, repair the lining, then repopulate.
 - [Main.dc](https://empowerx3.com/empower-core/Main.dc)
+- [Expected%20results%20and%20timeline %20ExoPod%20(2)%20(002).pdf](https://empowerx3.com/Expected%20results%20and%20timeline_%20ExoPod%20(2)%20(002).pdf)
 - [Genetic Meal Prep & DNA-Based Nutrition | EmpowerX3](https://empowerx3.com/genetic-meal-prep): Your genetics and methylation cycle should shape what you eat. EmpowerX3 builds chef-prepared meal plans from your DNA and bloodwork data.
 - [90-Day Gut Rebuild & Detox Program | EmpowerX3 Marble Falls, TX](https://empowerx3.com/gut-rebuild): Tired, bloated and running on caffeine? EmpowerX3's 90-day gut rebuild combines lab work, personal coaching and every product you need. Book a free call.
 - [Guided Mold Recovery & Detox Program | EmpowerX3 Marble Falls, TX](https://empowerx3.com/mold-recovery): Dealt with mold at home or work and still don't feel like yourself? EmpowerX3's guided mold recovery program pairs labs, coaching and a phased detox plan. Book a free call.

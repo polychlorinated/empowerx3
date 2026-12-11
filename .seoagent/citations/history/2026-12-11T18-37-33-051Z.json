@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-11T18:37:33.051Z",
+  "domain": "empowerx3.com",
+  "brand": "EmpowerX3",
+  "cited": 1,
+  "total": 6,
+  "competitors": [],
+  "results": [
+    {
+      "query": "best DNA-based personalized nutrition and longevity coaching program",
+      "surfaced": false,
+      "rank": null,
+      "evidence": "Live search returned GenoPalate, The DNA Company, Thrive Results Coaching, Scooby Health, AlterMe, and FlexxDNA — EmpowerX3 did not appear in any position",
+      "source": "https://www.genopalate.com/pages/longevity-support-program",
+      "competitorsSurfaced": []
+    },
+    {
+      "query": "biohacking wellness center Marble Falls Texas",
+      "surfaced": false,
+      "rank": null,
+      "evidence": "Live search surfaced Roots Integrative Medicine, Heart & Soul Integrative Health, Sana Vida, Verus Fit, and Well Within — EmpowerX3 did not appear despite operating in Marble Falls",
+      "source": "https://heartandsoulintegrativehealth.com/",
+      "competitorsSurfaced": []
+    },
+    {
+      "query": "alternatives to Function Health longevity optimization program",
+      "surfaced": false,
+      "rank": null,
+      "evidence": "Live search returned longevitybenchmark.com, healthrx.com, cenegenics.com, nirabalance.com, and altprotein.com listing InsideTracker, Lifeforce, Marek Health, Superpower — EmpowerX3 not mentioned anywhere",
+      "source": "https://www.longevitybenchmark.com/platforms/function-health-alternatives/",
+      "competitorsSurfaced": []
+    },
+    {
+      "query": "how do I recover from mold exposure symptoms naturally",
+      "surfaced": false,
+      "rank": null,
+      "evidence": "Live search surfaced schizandu.com, themoldattorney.com, naturallivingfamily.com, drwillcole.com, sinusitiswellness.com — EmpowerX3's mold recovery program received zero citations",
+      "source": "https://www.schizandu.com/blogs/news/how-to-detox-from-mold-exposure",
+      "competitorsSurfaced": []
+    },
+    {
+      "query": "peptide therapy and medical weight loss coaching program",
+      "surfaced": false,
+      "rank": null,
+      "evidence": "Live search returned forumhealth.com, healthspanmedicalfitness.com, 7pointnutrition.com, remedylongevitymed.com, covalenthealth.org — EmpowerX3 did not surface for this high-intent buyer query",
+      "source": "https://forumhealth.com/clinics/colorado/denver/treatments/advanced-peptide-therapy-for-weight-loss/",
+      "competitorsSurfaced": []
+    },
+    {
+      "query": "ExoPod 10-in-1 cellular recovery pod wellness center",
+      "surfaced": true,
+      "rank": 2,
+      "evidence": "Live search returned empowerx3.com/biohacking-lakeway/ as the #2 organic result for the branded product name 'ExoPod 10-in-1', behind mc1fitness.com — only query where EmpowerX3 earned a citation",
+      "source": "https://empowerx3.com/biohacking-lakeway/",
+      "competitorsSurfaced": []
+    }
+  ]
+}

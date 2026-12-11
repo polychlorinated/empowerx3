@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-11T18:27:01.810Z",
+  "domain": "empowerx3.com",
+  "brand": "EmpowerX3",
+  "cited": 1,
+  "total": 6,
+  "competitors": [],
+  "results": [
+    {
+      "query": "best DNA-based longevity coaching program with personalized genetic health plan",
+      "surfaced": false,
+      "rank": null,
+      "evidence": "Web search returned 7 named competitors (GenoPalate, Posh Fitness, The DNA Company, Better Life Protocols, Scooby Health, FlexxDNA, Hack My DNA); EmpowerX3 / empowerx3.com not present in any result",
+      "source": "https://www.genopalate.com/products/unlimited-health-coaching-program",
+      "competitorsSurfaced": []
+    },
+    {
+      "query": "best biohacking wellness center in Texas with peptide therapy and genetic testing for longevity",
+      "surfaced": false,
+      "rank": null,
+      "evidence": "Results surfaced Helix Biowellness, Ways2Well, VitaLongevity, Wellness Elite Fitness, and New Era Wellness Center — no mention of EmpowerX3 or empowerx3.com despite being a Texas biohacking wellness center with peptide therapy",
+      "source": "https://healingmaps.com/best-peptide-clinics-in-austin/",
+      "competitorsSurfaced": []
+    },
+    {
+      "query": "alternatives to Function Health for longevity coaching with DNA and blood work analysis",
+      "surfaced": false,
+      "rank": null,
+      "evidence": "Answer engine cited InsideTracker, Lifeforce, Superpower, TruDiagnostic, Tally Health, GenoPalate, and 10x Health System — EmpowerX3 not present in any of the 10 results returned",
+      "source": "https://www.jinfiniti.com/compare/function-health-alternatives/",
+      "competitorsSurfaced": []
+    },
+    {
+      "query": "how do I recover from mold exposure symptoms like fatigue and brain fog with a guided detox program",
+      "surfaced": false,
+      "rank": null,
+      "evidence": "Results cited Mold Action Plan, OrthoLiving, Iris Wellness Center, Resilient Wisdom, and Mold Education — EmpowerX3's Mold Recovery Program does not appear in any cited source",
+      "source": "https://moldactionplan.com/mold-detox/",
+      "competitorsSurfaced": []
+    },
+    {
+      "query": "medical weight loss program using DNA and genetic meal planning combined with peptide therapy",
+      "surfaced": false,
+      "rank": null,
+      "evidence": "Results surfaced DNA Diet Club, SlimGenetix, DNA Weight Loss & Wellness, Genesis Wellness & Aesthetics, and Nutrigenetics Specialists — EmpowerX3's genetically personalized medical weight loss offering is absent",
+      "source": "https://slimgenetix.com/pages/the-program",
+      "competitorsSurfaced": []
+    },
+    {
+      "query": "ExoPod 10-in-1 cellular recovery pod wellness center near me infrared and red light therapy",
+      "surfaced": true,
+      "rank": 3,
+      "evidence": "empowerx3.com/biohacking-lakeway/ appeared as the 3rd organic result in a web search for the ExoPod, explicitly cited alongside EECP Utah, Nawra Wellness, Go Figure Health, and Midwest Wellness Lounge — the only query where EmpowerX3 earns a citation",
+      "source": "https://empowerx3.com/biohacking-lakeway/",
+      "competitorsSurfaced": []
+    }
+  ]
+}
