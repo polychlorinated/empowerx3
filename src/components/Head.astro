@@ -47,6 +47,38 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-MKZPN74V');</script>
 <!-- End Google Tag Manager -->
 
+<!-- Conversion event tracking: pushes events to GTM dataLayer (GA4 event tags live in GTM-MKZPN74V) -->
+<script is:inline>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+  function track(name, params) {
+    window.dataLayer.push(Object.assign({ event: name }, params || {}));
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target;
+    var link = el && el.closest ? el.closest('a') : null;
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    var text = (link.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60);
+    if (href.indexOf('calendar.app.google') !== -1 || href.indexOf('calendar.google.com/calendar/appointments') !== -1) {
+      track('booking_click', { booking_destination: 'google_calendar', link_url: href, link_text: text, page_path: window.location.pathname });
+      return;
+    }
+    if (href === '/book' || href.indexOf('/book?') === 0 || href === '/book-exopod') {
+      track('booking_intent', { destination: href, link_text: text, page_path: window.location.pathname });
+      return;
+    }
+    if (href.indexOf('mailto:') === 0) {
+      track('contact_click', { method: 'email', page_path: window.location.pathname });
+      return;
+    }
+    if (href.indexOf('tel:') === 0) {
+      track('contact_click', { method: 'phone', page_path: window.location.pathname });
+    }
+  }, true);
+})();
+</script>
+
 <!-- Primary -->
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />

@@ -2,3 +2,5 @@
 /empower-core /solutions 301
 /empower-core/* /solutions 301
 /contact /book 301
+/book/ /book 301
+/book-exopod/ /book-exopod 301

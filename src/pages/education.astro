@@ -7,8 +7,8 @@ import ComplianceFooter from '@/components/education/ComplianceFooter.astro';
 ---
 
 <BaseLayout
-  title="What's Draining You? A Solutions Library for Fatigue, Fog & Gut Issues | EmpowerX3"
-  description="Tired, foggy, bloated or crashing — and no one can tell you why? Take the 60-second symptom check, then read the guide that matches. Root-cause answers for energy, digestion and environmental health. Free call."
+  title="Fatigue, Brain Fog & Gut Issues: Where to Start | EmpowerX3"
+  description="Tired, foggy, bloated or crashing — and no one can tell you why? Take the 60-second symptom check and read the guide that matches."
   og={{
     title: "What's Draining You? A Solutions Library for Fatigue, Fog & Gut Issues | EmpowerX3",
     description: "Tired, foggy, bloated or crashing? Take the 60-second symptom check, then read the guide that matches. Root-cause answers for energy, digestion and environmental health.",
@@ -382,6 +382,8 @@ import ComplianceFooter from '@/components/education/ComplianceFooter.astro';
       else key = 'none';
 
       const result = results[key];
+      (window as any).dataLayer = (window as any).dataLayer || [];
+      (window as any).dataLayer.push({ event: 'symptom_checker_complete', result: key });
       document.getElementById('checker-result-heading')!.textContent = result.heading;
       document.getElementById('checker-result-body')!.textContent = result.body;
 
