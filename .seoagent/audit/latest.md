@@ -1,14 +1,41 @@
 ---
 domain: empowerx3.com
 audited_at: 2026-12-11
-reaudited_at: 2026-12-11
+reaudited_at: 2026-12-19
 evidence: .seoagent/audit/evidence.md
 findings_source: .seoagent/audit/findings.md
-pages_audited: 25
+pages_audited: 27
 capture_complete: true
 ---
 
 # Technical SEO Audit — empowerx3.com
+
+## 📊 Re-audit 2026-12-19 (live crawl + GSC refresh)
+
+**Live crawl:** 27/27 pages captured from https://empowerx3.com (complete). Machine findings: **0 confirmed technical findings**. Every indexable page passes title, meta description, canonical, Open Graph, Twitter card, JSON-LD, single-H1, alt-text and server-render checks. robots.txt and sitemap (21 URLs; noindex privacy/terms excluded) clean; 6 excluded pages are intentional (noindex: /privacy, /terms, /thank-you; robots Disallow: /portal*). Evidence: `.seoagent/audit/findings.md`, `.seoagent/audit/evidence.md`.
+
+**GSC indexing coverage:** **18 indexed / 21 inspected sitemap URLs (86%)**, 3 not indexed — up from 7/21 (33%) on 2026-12-11 and 17/23 (74%) earlier today. Evidence: `.seoagent/audit/indexing.md`.
+
+- **✅ Fixed since 2026-12-11 / earlier today:** 18 sitemap URLs now indexed; `/education/wake-up-tired-after-8-hours` now indexed; `/privacy` and `/terms` removed from sitemap (noindex); `/contact` removed.
+- **⚠️ Still open (GSC, Confirmed — Evidence: indexing.md § Not indexed):**
+  - `https://empowerx3.com/education/how-to-choose-a-biohacking-wellness-center-in-texas/` — "Crawled - currently not indexed" (last crawl 2026-12-12). In-content links were added 2026-12-19 from pillar, /solutions, /tools, /biohacking-lakeway; next: request indexing in GSC.
+  - `https://empowerx3.com/book/` and `https://empowerx3.com/book-exopod/` — "Alternate page with proper canonical tag" (GSC last crawl 2026-12-11, before today's fix). Canonical/sitemap/redirects standardized to trailing-slash URLs today; pending Google recrawl to verify.
+- **Google Analytics 4 connected 2026-12-19** — property `524268113` (`empowerx3-analytics`), queried via Analytics Data API as `gary.brandt@empowerx3.com` using local OAuth client `~/.config/ga4/oauth-client.json` + ADC. Evidence: GA4 Data API runReport 2026-12-19 (America/Chicago timezone).
+  - **Last 28 days (Nov 19–Dec 19, before today's tracking changes):** 219 active users · 263 sessions · 391 pageviews · 16.3% engagement · 69s avg session · 0 key events. Previous 28 days: 282 users · 361 sessions · 709 views · 42.4% engagement · 179s avg session.
+  - **Channels (28d):** Direct 238 sessions (13.9% engagement), Organic Search 11 (54.5%), Referral 11, AI Assistant 2, Unassigned 1. ~90% Direct with low engagement; datacenter cities (Council Bluffs, Singapore, Amsterdam, Ashburn, Prague, San Jose) suggest bot/unqualified traffic.
+  - **Organic search is tiny:** 11 sessions / 9 users in 28 days (90d organic landing pages: / 16 sessions, /tools/ 8, /genetic-meal-prep/ 2, one education article 1).
+- **✅ Traffic-quality & conversion tracking fixes deployed 2026-12-19 (commits 6688a2f, 0419907, 4691921, 50192c5, 50e1ab9):**
+  - Switched from GTM container `GTM-MKZPN74V` (only held the GA4 pageview tag; no GTM account access for Gary) to direct `gtag.js` on production hostnames only → preview `pages.dev` traffic no longer tracked; custom events send straight to GA4 without GTM tags.
+  - Events live: `generate_lead` (/thank-you), `booking_intent` (clicks to /book or /book-exopod), `booking_click` (Google Calendar booking links), `contact_click` (mailto/tel), `symptom_checker_complete` (/education symptom checker).
+  - GA4 key events created (Confirmed via Admin API): `generate_lead`, `booking_intent`, `booking_click`, `contact_click` (plus existing `purchase`); retention raised 2 months → 14 months. Evidence: GA4 Admin API 2026-12-19.
+  - Sitemap cleaned (21 URLs, privacy/terms removed), exact-match trailing-slash canonical consistency (`/book` → 301 `/book/`, sitemap and canonical tags trailing slash; `/book/` and `/book-exopod/` now 200).
+  - In-content internal links added to both not-indexed articles from pillar, /solutions, /tools, /biohacking-lakeway, /gut-rebuild, digestion-energy, why-probiotics-didnt-work, why-am-i-bloated-every-afternoon.
+  - Titles >60 chars and meta descriptions >160 chars trimmed across 17 pages.
+- **Remaining traffic-quality notes:** `wp.empowerx3.com` is a live default WordPress install (6 sessions/90d in GA4; no GTM in its HTML) — consider taking it down or noindexing it (it is also the fallback GraphQL endpoint in `src/lib/graphql.ts`); GA4 Data Filters aren't exposed by the Admin API (set an exclude-hostname filter in GA4 UI if desired); `/contact` hits in 28d were pre-Dec-11 redirect removal (0 in Dec 12–19 per GA4 query).
+- **Evidence gaps / next levers:**
+  - **Organic visibility is still near zero:** GSC shows ~70 total impressions across all pages in pages.md (top page: 10 impressions) and 1 click. The site is indexed but not yet ranking for meaningful queries — content depth + keyword targeting (see keywords.md easy wins: "medical weight loss program" 3,600 vol / KD 18, "body mind spirit wellness" 210 / 14, "whole person wellness" 90 / 18) is the main growth opportunity.
+  - **A PDF is getting GSC impressions:** `https://empowerx3.com/Expected results and timeline_ ExoPod (2) (002).pdf` (1 impression, pos 2.0) — rename/redirect to a clean URL or convert into an HTML page.
+  - **5 cloud briefs pending** in `.seoagent/briefs/` (PILLAR + 2 SUB + 2 LONGTAIL in the whole-person-longevity cluster) — roadmap items awaiting writing.
 
 Crawled https://empowerx3.com live on 2026-12-11 (25/25 pages captured, complete). All findings are **Confirmed** against `.seoagent/audit/evidence.md` unless labeled otherwise.
 

@@ -1,10 +1,10 @@
 ---
 generated: false
-analyzed_at: 2026-12-11T16:47:53.348Z
-page_count: 26
-orphan_count: 1
+analyzed_at: 2026-12-19T21:38:29.368Z
+page_count: 27
+orphan_count: 0
 weak_count: 3
-orphans_json: ["https://empowerx3.com/empower-core/Main.dc"]
+orphans_json: []
 ---
 
 # Internal Links
@@ -13,17 +13,13 @@ Internal link analysis of the pages discovered in this repo (empowerx3.com). **O
 and users to reach and tend to underperform. Add relevant internal links
 pointing at them (from related, higher-authority pages).
 
-Scanned 56 files, 126 internal links, 26 pages.
+Scanned 58 files, 167 internal links, 27 pages.
 
 _Note: this scans the repo, so links inside CMS-hosted content aren't counted._
 
-## Orphan pages (1)
+## Orphan pages
 
-No internal links point to these. Add links from related pages.
-
-| Page | Suggested link source (fill in) |
-|---|---|
-| https://empowerx3.com/empower-core/Main.dc | — |
+None — every page has at least one inbound internal link. 🎉
 
 ## Weakly linked (3)
 
