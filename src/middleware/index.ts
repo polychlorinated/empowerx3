@@ -9,6 +9,14 @@ const SESSION_VALUE = 'authenticated'; // In production, use a signed JWT or sec
 export const onRequest = defineMiddleware(async ({ url, cookies, redirect, locals }, next) => {
   const path = url.pathname;
 
+  // Canonical URLs have no trailing slash (except root). Redirect server-rendered
+  // routes like /book/ and /book-exopod/ so Google sees one URL.
+  if (path.length > 1 && path.endsWith('/')) {
+    const target = new URL(url);
+    target.pathname = path.replace(/\/+$/, '');
+    return redirect(target.toString(), 301);
+  }
+
   // Only gate /portal/* routes
   if (!path.startsWith(PORTAL_PREFIX)) {
     return next();
