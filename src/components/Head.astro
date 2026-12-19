@@ -26,7 +26,18 @@ const {
 } = Astro.props;
 
 const siteUrl = 'https://empowerx3.com';
-const resolvedCanonical = canonical ?? new URL(Astro.url.pathname, siteUrl).href;
+const rawCanonical = canonical ?? new URL(Astro.url.pathname, siteUrl).href;
+// Site URLs resolve to trailing-slash form (Astro builds each route as /path/index.html);
+// keep canonical + og:url consistent with the final 200 URL and the sitemap.
+const resolvedCanonical = (() => {
+  try {
+    const u = new URL(rawCanonical);
+    if (!u.pathname.endsWith('/')) u.pathname += '/';
+    return u.href;
+  } catch {
+    return rawCanonical;
+  }
+})();
 const ogTitle = og?.title ?? title;
 const ogDesc = og?.description ?? description;
 const ogImage = og?.image ?? `${siteUrl}/og-default.webp`;

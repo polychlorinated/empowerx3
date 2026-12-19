@@ -24,10 +24,6 @@ export default defineConfig({
         !page.startsWith('https://empowerx3.com/privacy') &&
         !page.startsWith('https://empowerx3.com/terms'),
       serialize: (item) => {
-        // Canonical URLs are served without a trailing slash (except the root).
-        if (item.url !== 'https://empowerx3.com/') {
-          item.url = item.url.replace(/\/$/, '');
-        }
         // Signal recency to search and AI engines
         item.lastmod = new Date();
         return item;
