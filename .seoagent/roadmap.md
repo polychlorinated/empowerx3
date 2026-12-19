@@ -24,8 +24,8 @@ Generated 2026-12-11 from the Phase 1 audit (evidence: .seoagent/audit/evidence.
 ## Medium
 
 - [x] Connect Search Console (`seoagent login` then `seoagent gsc connect`), run `seoagent indexing` for indexing coverage — done 2026-12-11: 7/21 indexed (33%), see audit/latest.md § 7–8
-- [ ] Request indexing in GSC for the 5 "URL is unknown to Google" pages (/book-exopod, /gut-rebuild, /education/wake-up-tired-after-8-hours, /education/why-detox-made-me-feel-worse, /education/the-complete-empowerx3-guide-to-whole-person-longevity)
-- [ ] Add 1–2 in-context internal links from /solutions and /tools to the 6 "Discovered - currently not indexed" education pages, then request indexing
+- [x] Request indexing in GSC for the 5 "URL is unknown to Google" pages — all 5 now indexed as of 2026-12-19
+- [x] Add 1–2 in-context internal links from /solutions and /tools to the 6 "Discovered - currently not indexed" education pages — done 2026-12-11/19; all now indexed except how-to-choose-a-biohacking-wellness-center-in-texas (request indexing)
 - [x] Resolve /contact canonical alternate (check chosen canonical in GSC; differentiate /contact vs /book or consolidate) — done 2026-12-11: form merged into /book (calendar + form + ContactPage schema), /contact 301s to /book, nav/footer/tools/education/terms/privacy links updated, /contact removed from sitemap
 - [x] Fill `.seoagent/okf/` bundle (references/open-knowledge-format.md), `seoagent okf validate`, sync to publish at /.well-known/okf/ — done 2026-12-11: 13 files, validated, live at /.well-known/okf/index.md (200)
 - [x] Write the next brief: how-empowerx3s-medical-weight-loss-coaching-starts-with-your-biology.md (SUB) — done 2026-12-11: published live, tracked, pillar links to it
