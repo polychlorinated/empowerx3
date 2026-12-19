@@ -39,20 +39,29 @@ if (import.meta.env.DEV) {
 }
 ---
 
-<!-- Google Tag Manager (production hostname only — keeps preview/dev traffic out of GA4) -->
-<script>(function(w,d,s,l,i){if(location.hostname!=='empowerx3.com'&&location.hostname!=='www.empowerx3.com')return;w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-MKZPN74V');</script>
-<!-- End Google Tag Manager -->
+<!-- Google tag (gtag.js) — production hostname only, keeps preview/dev traffic out of GA4 -->
+<script is:inline>
+window.dataLayer = window.dataLayer || [];
+window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+(function () {
+  var host = location.hostname;
+  if (host !== 'empowerx3.com' && host !== 'www.empowerx3.com') return;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-R6BXBTN8KS';
+  document.head.appendChild(s);
+  window.gtag('js', new Date());
+  window.gtag('config', 'G-R6BXBTN8KS');
+})();
+</script>
 
-<!-- Conversion event tracking: pushes events to GTM dataLayer (GA4 event tags live in GTM-MKZPN74V) -->
+<!-- Conversion event tracking -->
 <script is:inline>
 (function () {
-  window.dataLayer = window.dataLayer || [];
   function track(name, params) {
-    window.dataLayer.push(Object.assign({ event: name }, params || {}));
+    var host = location.hostname;
+    if (host !== 'empowerx3.com' && host !== 'www.empowerx3.com') return;
+    if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
   }
   document.addEventListener('click', function (e) {
     var el = e.target;

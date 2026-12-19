@@ -382,8 +382,9 @@ import ComplianceFooter from '@/components/education/ComplianceFooter.astro';
       else key = 'none';
 
       const result = results[key];
-      (window as any).dataLayer = (window as any).dataLayer || [];
-      (window as any).dataLayer.push({ event: 'symptom_checker_complete', result: key });
+      if (typeof (window as any).gtag === 'function') {
+        (window as any).gtag('event', 'symptom_checker_complete', { result: key });
+      }
       document.getElementById('checker-result-heading')!.textContent = result.heading;
       document.getElementById('checker-result-body')!.textContent = result.body;
 
